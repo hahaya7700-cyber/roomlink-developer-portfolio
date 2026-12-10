@@ -279,7 +279,7 @@ function App() {
                 </div>
 
                 <div className="timeline-item">
-                  <strong>하이미디어 아카데미 · IBM 05기</strong>
+                  <strong>대한상공회의소 · IBM 05기</strong>
                   <span>개발자 교육과정</span>
                   <p>
                     Cloud Native 기반
